@@ -1,222 +1,372 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Domino Score AI | NovaTech &amp; Play</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Domino Score AI</title>
   <style>
     :root {
       --bg: #f8fafc;
       --card: #ffffff;
-      --border: #e2e8f0;
       --text: #1e293b;
       --muted: #64748b;
-      --primary: #2563eb;
-      --green-bg: #f0fdf4;
-      --green-border: #bbf7d0;
-      --green-text: #166534;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --green-bg: #ecfdf5;
+      --green-border: #a7f3d0;
+      --green-text: #065f46;
     }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      padding: 32px 16px;
+      line-height: 1.75;
+      padding: 28px 16px;
     }
+
     .container {
       max-width: 820px;
       margin: 0 auto;
-    }
-    .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 40px 36px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
     }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
     .badge {
       display: inline-block;
-      background: #eff6ff;
-      color: var(--primary);
-      font-size: 0.75rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      letter-spacing: 0.5px;
     }
+
+    .lang-switcher {
+      display: flex;
+      gap: 8px;
+      direction: ltr;
+    }
+
+    .lang-btn {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
     h1 {
-      font-size: 1.9rem;
+      font-size: 1.85rem;
       font-weight: 800;
       color: #0f172a;
       margin-bottom: 8px;
     }
+
     .meta {
+      font-size: 0.9rem;
       color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 28px;
       padding-bottom: 20px;
+      margin-bottom: 24px;
       border-bottom: 1px solid var(--border);
     }
+
     h2 {
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: #0f172a;
-      margin-top: 28px;
-      margin-bottom: 12px;
+      margin: 24px 0 10px 0;
     }
-    p {
+
+    p { margin-bottom: 12px; color: #334155; }
+
+    ul {
+      padding-inline-start: 22px;
       margin-bottom: 14px;
       color: #334155;
     }
-    ul {
-      margin: 10px 0 18px 22px;
-      color: #334155;
-    }
-    li {
-      margin-bottom: 8px;
-    }
+
+    li { margin-bottom: 8px; }
+
     .highlight-box {
       background: var(--green-bg);
       border: 1px solid var(--green-border);
       color: var(--green-text);
-      border-radius: 10px;
-      padding: 14px 18px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin: 14px 0 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 14px 0;
+      font-weight: 500;
     }
-    .contact-card {
+
+    .contact-box {
       background: #f8fafc;
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-top: 14px;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 12px;
     }
-    .contact-card p {
-      margin-bottom: 8px;
-    }
-    .contact-card p:last-child {
-      margin-bottom: 0;
-    }
-    a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
     footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
       text-align: center;
-      margin-top: 28px;
+      font-size: 0.85rem;
       color: var(--muted);
-      font-size: 0.88rem;
     }
-    @media (max-width: 600px) {
-      .card {
-        padding: 26px 20px;
-      }
-      h1 {
-        font-size: 1.55rem;
-      }
+
+    @media (max-width: 520px) {
+      .container { padding: 22px 16px; }
+      h1 { font-size: 1.5rem; }
     }
   </style>
 </head>
 <body>
+  <main class="container">
+    <div class="top-bar">
+      <span class="badge" id="badge">OFFICIAL POLICY</span>
+      <nav class="lang-switcher notranslate" translate="no" aria-label="Language Selector">
+        <button type="button" class="lang-btn" data-lang="ar">العربية</button>
+        <button type="button" class="lang-btn active" data-lang="en">English</button>
+        <button type="button" class="lang-btn" data-lang="fr">Français</button>
+      </nav>
+    </div>
 
-  <div class="container">
-    <main class="card">
-      <span class="badge">Official Policy</span>
-      <h1>Privacy Policy for Domino Score AI</h1>
-      <div class="meta">
-        <strong>Developer:</strong> NovaTech &amp; Play &nbsp;&bull;&nbsp; <strong>Effective Date:</strong> November 25, 2026
-      </div>
+    <h1 id="title">Privacy Policy for Domino Score AI</h1>
+    <p class="meta" id="meta">Developer: <strong>NovaTech &amp; Play</strong> &bull; Effective Date: November 25, 2026</p>
 
-      <h2>&#128075; 1. Introduction</h2>
-      <p>
-        Welcome to <strong>Domino Score AI</strong>, developed by <strong>NovaTech &amp; Play</strong>. Your privacy is of paramount importance to us. This Privacy Policy describes how we handle information in connection with your use of our mobile application.
-      </p>
-      <p>
-        By downloading, accessing, or using Domino Score AI, you agree to the practices outlined in this policy.
-      </p>
-
-      <h2>&#128247; 2. Camera Usage &amp; On-Device Processing</h2>
-      <p>
-        Domino Score AI requires access to your device's camera solely to deliver its core feature: automatic detection and counting of domino pips (points).
-      </p>
-      <div class="highlight-box">
-        &#128274; 100% On-Device Processing: All computer vision and machine learning calculations happen directly and locally on your phone.
-      </div>
-      <ul>
-        <li>We do <strong>not</strong> record, capture, or save any photos or video footage to persistent storage.</li>
-        <li>No images or camera streams are ever transmitted, uploaded, or shared with external servers or third parties.</li>
-        <li>Camera access is active only while the AI scanner screen is open and stops immediately once you navigate away.</li>
-      </ul>
-
-      <h2>&#128226; 3. Advertising (Google AdMob)</h2>
-      <p>
-        The free version of Domino Score AI displays third-party advertisements delivered by <strong>Google AdMob</strong>.
-      </p>
-      <p>
-        To serve contextual, personalized, or frequency-capped advertisements, Google AdMob may collect and process pseudonymous identifiers and device data, including:
-      </p>
-      <ul>
-        <li>Google Advertising ID (AAID on Android).</li>
-        <li>General device details (device model, operating system version, carrier).</li>
-        <li>Coarse IP address (used for approximate geographic location).</li>
-        <li>Ad performance and interaction metrics.</li>
-      </ul>
-      <p>
-        For more details on how Google handles advertising data and how you can opt out of personalized ads in your Android device settings, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.
-      </p>
-
-      <h2>&#128179; 4. In-App Purchases (Google Play Billing)</h2>
-      <p>
-        Domino Score AI offers an optional in-app purchase to permanently remove all advertisements ("Remove Ads Lifetime").
-      </p>
-      <ul>
-        <li>All financial transactions are handled exclusively and securely by <strong>Google Play In-App Billing</strong>.</li>
-        <li>The developer does <strong>not</strong> collect, process, or store your credit card numbers, bank details, or billing addresses.</li>
-        <li>Your purchase status is verified securely via cryptographic signatures provided by the Google Play Store and stored encrypted on your device.</li>
-      </ul>
-
-      <h2>&#128190; 5. Local Storage &amp; Security</h2>
-      <p>
-        Match scores, game history, and custom player/team names are stored exclusively in the local sandboxed storage on your device (Hive / Encrypted Storage). We do not operate remote user accounts, and your game scores remain strictly private to your device.
-      </p>
-
-      <h2>&#128118; 6. Children's Privacy</h2>
-      <p>
-        Domino Score AI is designed for a general audience and is not directed at children under the age of 13. We do not knowingly collect personal identifiable information from children under 13.
-      </p>
-
-      <h2>&#128260; 7. Changes to This Privacy Policy</h2>
-      <p>
-        We may occasionally update this Privacy Policy. Any updates will be reflected on this page with an updated "Effective Date". We encourage you to review this policy periodically.
-      </p>
-
-      <h2>&#128235; 8. Contact Information</h2>
-      <p>
-        If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact the developer directly:
-      </p>
-      <div class="contact-card">
-        <p><strong>Developer:</strong> NovaTech &amp; Play</p>
-        <p><strong>Application:</strong> Domino Score AI</p>
-        <p><strong>Support Email:</strong> <a href="mailto:cherif.dev.support@gmail.com">cherif.dev.support@gmail.com</a></p>
-      </div>
-    </main>
+    <div id="content"></div>
 
     <footer>
-      &copy; 2026 Domino Score AI &bull; NovaTech &amp; Play &bull; All Rights Reserved
+      <p id="footer-text">&copy; 2026 Domino Score AI &bull; NovaTech &amp; Play &bull; All Rights Reserved</p>
     </footer>
-  </div>
+  </main>
 
+  <script>
+    (function () {
+      const policies = {
+        en: {
+          dir: 'ltr',
+          badge: 'OFFICIAL POLICY',
+          title: 'Privacy Policy for Domino Score AI',
+          meta: 'Developer: <strong>NovaTech &amp; Play</strong> &bull; Effective Date: November 25, 2026',
+          footer: '© 2026 Domino Score AI • NovaTech & Play • All Rights Reserved',
+          html: `
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Domino Score AI</strong>, developed by <strong>NovaTech &amp; Play</strong>. Your privacy is of paramount importance to us. This Privacy Policy describes how we handle information in connection with your use of our mobile application.</p>
+            <p>By downloading, accessing, or using Domino Score AI, you agree to the practices outlined in this policy.</p>
+
+            <h2>2. Camera Usage &amp; On-Device Processing</h2>
+            <p>Domino Score AI requires access to your device's camera solely to deliver its core feature: automatic detection and counting of domino pips (points).</p>
+            <div class="highlight-box">🔒 <strong>100% On-Device Processing:</strong> All computer vision and machine learning calculations happen directly and locally on your phone.</div>
+            <ul>
+              <li>We do <strong>not</strong> record, capture, or save any photos or video footage to persistent storage.</li>
+              <li>No images or camera streams are ever transmitted, uploaded, or shared with external servers or third parties.</li>
+              <li>Camera access is active only while the AI scanner screen is open and stops immediately once you navigate away.</li>
+            </ul>
+
+            <h2>3. Advertising (Google AdMob)</h2>
+            <p>The free version of Domino Score AI displays third-party advertisements delivered by <strong>Google AdMob</strong>.</p>
+            <p>To serve relevant ads, measure ad performance, and prevent fraud, Google AdMob may collect and process pseudonymous identifiers and device data, including:</p>
+            <ul>
+              <li>Google Advertising ID (AAID on Android).</li>
+              <li>Basic device information (device model, operating system version, carrier).</li>
+              <li>Coarse IP address (used for approximate geographic location).</li>
+              <li>Ad performance and interaction metrics.</li>
+            </ul>
+            <p>For more details on how Google handles data in advertising, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.</p>
+
+            <h2>4. In-App Purchases (Google Play Billing)</h2>
+            <p>Domino Score AI offers an optional one-time in-app purchase ("Remove Ads") processed exclusively through <strong>Google Play Billing</strong>. We do not collect, process, or store your credit card numbers or financial billing details.</p>
+
+            <h2>5. Local Storage &amp; Security</h2>
+            <p>Match scores, game history, and custom player/team names are stored exclusively on your device's local storage. We do not operate cloud accounts or external databases, ensuring your game scores remain strictly private to your device.</p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Domino Score AI is designed for a general audience and is not directed at children under the age of 13. We do not knowingly collect personal identifiable information from children under 13.</p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may occasionally update this Privacy Policy. Any updates will be reflected on this page with an updated "Effective Date". We encourage you to review this policy periodically.</p>
+
+            <h2>8. Contact Information</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact the developer directly:</p>
+            <div class="contact-box">
+              <p><strong>Developer:</strong> NovaTech &amp; Play</p>
+              <p><strong>Application:</strong> Domino Score AI</p>
+              <p style="margin-bottom:0;"><strong>Support Email:</strong> <a href="mailto:cherif.dev.support@gmail.com">cherif.dev.support@gmail.com</a></p>
+            </div>
+          `
+        },
+        ar: {
+          dir: 'rtl',
+          badge: 'السياسة الرسمية',
+          title: 'سياسة الخصوصية لتطبيق Domino Score AI',
+          meta: 'المطوّر: <strong>NovaTech &amp; Play</strong> &bull; تاريخ السريان: 25 نوفمبر 2026',
+          footer: '© 2026 Domino Score AI • NovaTech & Play • جميع الحقوق محفوظة',
+          html: `
+            <h2>1. مقدمة</h2>
+            <p>مرحباً بك في تطبيق <strong>Domino Score AI</strong> من تطوير <strong>NovaTech &amp; Play</strong>. خصوصيتك تحظى بأولوية قصوى لدينا، وتوضح هذه السياسة كيفية التعامل مع البيانات عند استخدامك لتطبيقنا.</p>
+            <p>بتحميلك أو استخدامك لتطبيق Domino Score AI، فإنك توافق على الممارسات الموضحة في هذه السياسة.</p>
+
+            <h2>2. استخدام الكاميرا والمعالجة المحلية على الجهاز</h2>
+            <p>يطلب تطبيق Domino Score AI إذن الوصول إلى كاميرا جهازك لغرض واحد فقط هو تقديم ميزته الأساسية: التعرف التلقائي على قطع الدومينو وحساب نقاطها.</p>
+            <div class="highlight-box">🔒 <strong>معالجة محلية بنسبة 100%:</strong> تتم جميع عمليات الرؤية الحاسوبية والذكاء الاصطناعي مباشرةً ومحلياً على هاتفك دون اتصال بالإنترنت.</div>
+            <ul>
+              <li>نحن <strong>لا</strong> نسجّل أو نلتقط أو نحفظ أي صور أو مقاطع فيديو في ذاكرة التخزين.</li>
+              <li>لا يتم إرسال أو رفع أو مشاركة أي صور أو بث مباشر للكاميرا مع أي خوادم خارجية أو أطراف ثالثة.</li>
+              <li>يعمل الوصول إلى الكاميرا فقط أثناء فتح شاشة الماسح الذكي ويتوقف فوراً بمجرد مغادرتها.</li>
+            </ul>
+
+            <h2>3. الإعلانات (Google AdMob)</h2>
+            <p>تعرض النسخة المجانية من تطبيق Domino Score AI إعلانات مقدّمة من خدمة <strong>Google AdMob</strong>.</p>
+            <p>لتقديم إعلانات مناسبة وقياس أدائها ومنع الاحتيال، قد تجمع خدمة Google AdMob وتُعالج معرّفات غير شخصية وبيانات تقنية للجهاز، تشمل:</p>
+            <ul>
+              <li>معرّف إعلانات Google (AAID على نظام Android).</li>
+              <li>معلومات الجهاز الأساسية (طراز الجهاز، إصدار نظام التشغيل، ومزوّد الشبكة).</li>
+              <li>عنوان IP التقريبي (لتحديد الموقع الجغرافي العام).</li>
+              <li>مقاييس أداء الإعلانات والتفاعل معها.</li>
+            </ul>
+            <p>لمزيد من التفاصيل حول كيفية تعامل Google مع البيانات الإعلانية، يرجى مراجعة <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a> و<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">تقنيات إعلانات Google</a>.</p>
+
+            <h2>4. المشتريات داخل التطبيق (Google Play Billing)</h2>
+            <p>يوفر تطبيق Domino Score AI خيار شراء اختياري لمرة واحدة («إزالة الإعلانات») تتم معالجته حصرياً عبر نظام <strong>فوترة Google Play</strong>. نحن لا نجمع أو نعالج أو نخزّن أرقام بطاقاتك البنكية أو بياناتك المالية.</p>
+
+            <h2>5. التخزين المحلي والأمان</h2>
+            <p>تُحفظ نتائج المباريات وسجل اللعب وأسماء اللاعبين والفرق حصرياً في الذاكرة المحلية لجهازك. لا نستخدم حسابات سحابية أو قواعد بيانات خارجية، مما يضمن بقاء بيانات مبارياتك خاصة بك وحدك على جهازك.</p>
+
+            <h2>6. خصوصية الأطفال</h2>
+            <p>صُمّم تطبيق Domino Score AI للجمهور العام وليس موجهاً للأطفال دون سن 13 عاماً، ولا نجمع عن علم أي معلومات شخصية من الأطفال دون سن 13 عاماً.</p>
+
+            <h2>7. التعديلات على سياسة الخصوصية</h2>
+            <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر، وسيتم عكس أي تحديث في هذه الصفحة مع تعديل «تاريخ السريان». نشجعك على مراجعة هذه الصفحة بشكل دوري.</p>
+
+            <h2>8. معلومات التواصل</h2>
+            <p>إذا كانت لديك أي أسئلة أو استفسارات بخصوص سياسة الخصوصية هذه، يرجى التواصل مع المطوّر مباشرة:</p>
+            <div class="contact-box">
+              <p><strong>المطوّر:</strong> NovaTech &amp; Play</p>
+              <p><strong>التطبيق:</strong> Domino Score AI</p>
+              <p style="margin-bottom:0;"><strong>البريد الإلكتروني للدعم:</strong> <a href="mailto:cherif.dev.support@gmail.com">cherif.dev.support@gmail.com</a></p>
+            </div>
+          `
+        },
+        fr: {
+          dir: 'ltr',
+          badge: 'POLITIQUE OFFICIELLE',
+          title: 'Politique de confidentialité — Domino Score AI',
+          meta: 'Développeur : <strong>NovaTech &amp; Play</strong> &bull; Date d’entrée en vigueur : 25 novembre 2026',
+          footer: '© 2026 Domino Score AI • NovaTech & Play • Tous droits réservés',
+          html: `
+            <h2>1. Introduction</h2>
+            <p>Bienvenue sur <strong>Domino Score AI</strong>, développé par <strong>NovaTech &amp; Play</strong>. Votre vie privée est d’une importance capitale pour nous. Cette politique décrit la manière dont nous traitons les informations lors de l’utilisation de notre application mobile.</p>
+            <p>En téléchargeant ou en utilisant Domino Score AI, vous acceptez les pratiques décrites dans cette politique.</p>
+
+            <h2>2. Utilisation de la caméra et traitement local</h2>
+            <p>Domino Score AI nécessite l’accès à la caméra de votre appareil uniquement pour assurer sa fonction principale : la détection automatique et le comptage des points des dominos.</p>
+            <div class="highlight-box">🔒 <strong>Traitement 100 % local sur l’appareil :</strong> Tous les calculs de vision par ordinateur et d’intelligence artificielle s’effectuent directement sur votre téléphone.</div>
+            <ul>
+              <li>Nous n’enregistrons, ne capturons ni ne sauvegardons <strong>aucune</strong> photo ou vidéo sur le stockage de l’appareil.</li>
+              <li>Aucune image ni aucun flux vidéo n’est jamais transmis, téléversé ou partagé avec des serveurs externes ou des tiers.</li>
+              <li>L’accès à la caméra n’est actif que lorsque l’écran du scanner IA est ouvert et s’arrête immédiatement dès que vous le quittez.</li>
+            </ul>
+
+            <h2>3. Publicité (Google AdMob)</h2>
+            <p>La version gratuite de Domino Score AI affiche des publicités fournies par <strong>Google AdMob</strong>.</p>
+            <p>Pour diffuser des annonces pertinentes, mesurer leurs performances et prévenir la fraude, Google AdMob peut collecter et traiter des identifiants pseudonymes et des données techniques, notamment :</p>
+            <ul>
+              <li>L’identifiant publicitaire Google (AAID sur Android).</li>
+              <li>Les informations de base sur l’appareil (modèle, version du système d’exploitation, opérateur).</li>
+              <li>L’adresse IP approximative (utilisée pour la localisation géographique générale).</li>
+              <li>Les statistiques de performance et d’interaction avec les annonces.</li>
+            </ul>
+            <p>Pour en savoir plus sur la gestion des données par Google, veuillez consulter la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité de Google</a> et les <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Technologies publicitaires de Google</a>.</p>
+
+            <h2>4. Achats intégrés (Google Play Billing)</h2>
+            <p>Domino Score AI propose un achat intégré unique et facultatif (« Supprimer les publicités ») traité exclusivement via <strong>Google Play Billing</strong>. Nous ne collectons ni ne stockons vos informations bancaires.</p>
+
+            <h2>5. Stockage local et sécurité</h2>
+            <p>Les scores des parties, l’historique et les noms des joueurs ou équipes sont enregistrés uniquement dans le stockage local de votre appareil. Nous n’utilisons aucun compte cloud ni base de données externe.</p>
+
+            <h2>6. Confidentialité des enfants</h2>
+            <p>Domino Score AI s’adresse à un public général et n’est pas destiné aux enfants de moins de 13 ans. Nous ne collectons sciemment aucune donnée personnelle auprès d’enfants de moins de 13 ans.</p>
+
+            <h2>7. Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette politique de confidentialité occasionnellement. Toute mise à jour sera publiée sur cette page avec une nouvelle « Date d’entrée en vigueur ».</p>
+
+            <h2>8. Contact</h2>
+            <p>Pour toute question concernant cette politique de confidentialité, veuillez contacter directement le développeur :</p>
+            <div class="contact-box">
+              <p><strong>Développeur :</strong> NovaTech &amp; Play</p>
+              <p><strong>Application :</strong> Domino Score AI</p>
+              <p style="margin-bottom:0;"><strong>E-mail du support :</strong> <a href="mailto:cherif.dev.support@gmail.com">cherif.dev.support@gmail.com</a></p>
+            </div>
+          `
+        }
+      };
+
+      const buttons = document.querySelectorAll('.lang-btn');
+
+      function applyLanguage(lang) {
+        const p = policies[lang] || policies.en;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = p.dir;
+        document.getElementById('badge').textContent = p.badge;
+        document.getElementById('title').textContent = p.title;
+        document.getElementById('meta').innerHTML = p.meta;
+        document.getElementById('content').innerHTML = p.html;
+        document.getElementById('footer-text').textContent = p.footer;
+
+        buttons.forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLanguage(btn.getAttribute('data-lang'));
+        });
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (policies[urlLang]) {
+        applyLanguage(urlLang);
+      } else {
+        const navLang = (navigator.language || 'en').toLowerCase();
+        if (navLang.startsWith('ar')) applyLanguage('ar');
+        else if (navLang.startsWith('fr')) applyLanguage('fr');
+        else applyLanguage('en');
+      }
+    })();
+  </script>
 </body>
 </html>
