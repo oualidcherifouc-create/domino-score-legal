@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" class="notranslate" translate="no">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google" content="notranslate">
   <title>Privacy Policy — Domino Score AI</title>
   <style>
     :root {
@@ -38,13 +39,33 @@
       box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
     }
 
-    .top-bar {
+    .lang-switcher {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 20px;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 22px;
+      direction: ltr;
+    }
+
+    .lang-btn {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
     }
 
     .badge {
@@ -56,31 +77,7 @@
       padding: 4px 12px;
       border-radius: 999px;
       letter-spacing: 0.5px;
-    }
-
-    .lang-switcher {
-      display: flex;
-      gap: 8px;
-      direction: ltr;
-    }
-
-    .lang-btn {
-      background: #f1f5f9;
-      color: #475569;
-      border: 1px solid #cbd5e1;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .lang-btn:hover { border-color: var(--accent); color: var(--accent); }
-    .lang-btn.active {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
+      margin-bottom: 12px;
     }
 
     h1 {
@@ -153,15 +150,13 @@
 </head>
 <body>
   <main class="container">
-    <div class="top-bar">
-      <span class="badge" id="badge">OFFICIAL POLICY</span>
-      <nav class="lang-switcher notranslate" translate="no" aria-label="Language Selector">
-        <button type="button" class="lang-btn" data-lang="ar">العربية</button>
-        <button type="button" class="lang-btn active" data-lang="en">English</button>
-        <button type="button" class="lang-btn" data-lang="fr">Français</button>
-      </nav>
-    </div>
+    <nav class="lang-switcher" aria-label="Language Selector">
+      <button type="button" class="lang-btn" data-lang="ar">العربية</button>
+      <button type="button" class="lang-btn active" data-lang="en">English</button>
+      <button type="button" class="lang-btn" data-lang="fr">Français</button>
+    </nav>
 
+    <span class="badge" id="badge">OFFICIAL POLICY</span>
     <h1 id="title">Privacy Policy for Domino Score AI</h1>
     <p class="meta" id="meta">Developer: <strong>NovaTech &amp; Play</strong> &bull; Effective Date: November 25, 2026</p>
 
